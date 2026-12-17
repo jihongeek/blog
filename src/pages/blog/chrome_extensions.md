@@ -1,6 +1,6 @@
 ---
 title: '김지홍 추천 크롬 확장프로그램'
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 date: '2025-3-31'
 description: '강추합니다.'
 ---

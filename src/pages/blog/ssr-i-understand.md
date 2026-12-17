@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: '내가 이해한 SSR'
 date: '2025-11-27'
 description:

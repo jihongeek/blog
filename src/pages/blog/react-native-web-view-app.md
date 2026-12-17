@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: 리액트 네이티브로 웹뷰 앱 만들기
 date: '2026-04-29'
 ---

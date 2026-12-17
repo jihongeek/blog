@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: 웹 브라우저에서 핀치 줌 구현하기 (1)
 date: 2026-1-27
 ---

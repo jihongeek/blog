@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 date: "2026-06-30"
 title: 부산 공공 API에 대하여
 ---

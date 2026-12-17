@@ -1,6 +1,6 @@
 ---
 title: 새로운 시작
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 comments: true
 description: 화이팅입니다.
 keyword: life

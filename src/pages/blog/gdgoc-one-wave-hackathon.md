@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: '2026 GDGoC 연합해커톤 : ONE WAVE 참여 후기'
 date: 2026-2-26
 ---

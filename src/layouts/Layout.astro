@@ -1,78 +1,18 @@
-<!doctype html>
-<html lang="ko">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<meta name="description" content="introduction page and blog of jihongeek">
-		<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-jp.min.css" />
-		<style is:global>
-			html,
-			body {
-				width: 100%;
-			}
-			body {
-				display: flex;
-				justify-content: center;
-				font-family: "Pretendard JP", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Apple SD Gothic Neo", Meiryo, "Noto Sans JP", "Noto Sans KR", "Malgun Gothic", Osaka, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
-				background-color: rgb(255, 255, 240);
-				color : rgb(22,58,0);
-				margin: 0px 0px;
-				word-break: keep-all;
-				font-feature-settings: "ss05";
-			}
+---
+import Logo from '../components/logo/index.astro';
+import './layout.css';
+---
 
-			main {
-				margin: 48px 16px;
-				line-height: 1.5;
-			}
-			@media (min-width: 350px) {
-				main {
-					width: 350px;
-				}
-			
-			}
-
-			@media (min-width: 768px) {
-				main {
-				width: 768px;
-				}
-			
-			}
-			p {
-				text-align: left;
-				font-size: 1.35em;
-				max-width: 32em;
-			}
-
-			a {
-				color: rgb(140, 63, 0);
-			}
-
-			a:link,
-			a:visited {
-				text-decoration: rgb(140, 63, 0) solid underline;
-			}
-
-			button {
-				border: 2.35px solid;
-				border-color: rgb(22, 58, 0);
-				background-color: rgb(255, 255, 240);
-				color: rgb(22, 58, 0);
-				font-family: inherit;
-				font-size: 1.2em;
-				padding: 10px 20px;
-			}
-
-			button:hover {
-				background-color: rgb(22, 58, 0);
-				color: rgb(255, 255, 240);
-			}
-		</style>
-	</head>
-	
-		<slot />
-	
-</html>
-
+<head>
+  <meta charset="UTF-8" />
+  <meta property= "og:title" content="김지홍 | 金志洪"/>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jihongeek.com" />
+  <meta property="og:image" content="https://jihongeek.com/og_image.png" />
+  <meta property="og:description" content="김지홍 소개페이지" />
+  <meta name="twitter:card" content="summary_large_image">
+  <title>김지홍 | 金志洪</title>
+</head>
+<body>
+<slot/>
+</body>

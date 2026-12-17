@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: "JS 비동기 처리"
 date: "2026-5-29"
 description:

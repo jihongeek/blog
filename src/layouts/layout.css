@@ -1,0 +1,78 @@
+html,
+body {
+  width: 100%;
+}
+body {
+  display: flex;
+  justify-content: center;
+  font-family:
+    'Pretendard JP',
+    Pretendard,
+    -apple-system,
+    BlinkMacSystemFont,
+    system-ui,
+    Roboto,
+    'Helvetica Neue',
+    'Segoe UI',
+    'Hiragino Sans',
+    'Apple SD Gothic Neo',
+    Meiryo,
+    'Noto Sans JP',
+    'Noto Sans KR',
+    'Malgun Gothic',
+    Osaka,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    sans-serif;
+  background-color: rgb(255, 255, 240);
+  color: rgb(22, 58, 0);
+  margin: 0px 0px;
+  word-break: keep-all;
+  font-feature-settings: 'ss05';
+}
+
+main {
+  margin: 48px 16px;
+  line-height: 1.5;
+}
+@media (min-width: 350px) {
+  main {
+    width: 350px;
+  }
+}
+
+@media (min-width: 768px) {
+  main {
+    width: 768px;
+  }
+}
+p {
+  text-align: left;
+  font-size: 1.35em;
+  max-width: 32em;
+}
+
+a {
+  color: rgb(140, 63, 0);
+}
+
+a:link,
+a:visited {
+  text-decoration: rgb(140, 63, 0) solid underline;
+}
+
+button {
+  border: 2.35px solid;
+  border-color: rgb(22, 58, 0);
+  background-color: rgb(255, 255, 240);
+  color: rgb(22, 58, 0);
+  font-family: inherit;
+  font-size: 1.2em;
+  padding: 10px 20px;
+}
+
+button:hover {
+  background-color: rgb(22, 58, 0);
+  color: rgb(255, 255, 240);
+}

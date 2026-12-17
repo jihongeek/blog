@@ -1,5 +1,5 @@
 ---
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 title: '일반고🏫 3년 회고록📝'
 comments: true
 date: '2020-02-24'

@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: 2025년 회고
-date: '2025-12-29'
+date: 2025-12-29
 ---
 
 # 2025

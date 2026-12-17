@@ -1,0 +1,42 @@
+---
+import Logo from '../components/logo/index.astro';
+import './post-layout.css'
+const {frontmatter} = Astro.props ?? '김지홍 블로그'
+---
+
+<html lang="ko">
+  <head>  
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width"  />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content="introduction page and blog of jihongeek">
+		<link rel="preload" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />	
+		<title>{frontmatter.title}</title>
+		<style is:global>
+			
+		</style>
+  </head>
+  <main>
+	<Logo href="/blog" />
+	<h1>{frontmatter.title}</h1>
+	{frontmatter.date}
+
+  <slot/>
+	<script src="https://giscus.app/client.js"
+        data-repo="jihongeek/blog"
+        data-repo-id="R_kgDOPjvh4g"
+        data-category="General"
+        data-category-id="DIC_kwDOPjvh4s4C3hVG"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="ko"
+        crossorigin="anonymous"
+        async>
+</script>
+  </main>
+</html>

@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 date: '2026-3-31'
 title: 여기닷을 개발하며...
 ---

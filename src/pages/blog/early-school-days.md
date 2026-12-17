@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: 초등학생, 중학생, 고등학생 그리고 현재
 date: 2026-10-31
 ---

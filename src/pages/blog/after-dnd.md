@@ -1,9 +1,9 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: DND 후기
 tags:
   - project0
-date: 2026-09-30
+date: '2026-09-30'
 ---
 
 안녕하세요! 오랜만에 글을 올립니다. 이번에는 지난 7~8월 동안 제가 참여했던 DND에 대한 내용을 적어보려고 합니다.

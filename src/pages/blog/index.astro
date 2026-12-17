@@ -1,8 +1,8 @@
 ---
-import Layout from '../../layouts/Layout.astro';
+import Layout from '../../layouts/layout.astro';
 import type { MarkdownInstance } from 'astro';
 const matches = import.meta.glob<MarkdownInstance<{title : string; date : string}>>('./*.md',{eager: true});
-const posts = Object.values(matches)
+const posts = Object.values(matches).filter(({frontmatter}) => frontmatter.title && frontmatter.date)
 const years = new Set(posts.map(({frontmatter})=>new Date(frontmatter.date).getFullYear()))
 const compareRecent = (a:{frontmatter : {date : string}},b : {frontmatter : {date : string}}) => {
   return new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime(); 
@@ -17,7 +17,7 @@ const compareRecent = (a:{frontmatter : {date : string}},b : {frontmatter : {dat
   <img src="/Logo.svg" width="90px" height="90px" alt="김지홍 토마토 로고">
   </a>
   
-  <h1>김지홍 블로그.</strong></h1>
+  <h1>김지홍 블로그.</h1>
   <p>
     편히 읽다 가세요. <br>
   </p>
@@ -31,4 +31,3 @@ const compareRecent = (a:{frontmatter : {date : string}},b : {frontmatter : {dat
   }
     </main>
 </Layout>
-

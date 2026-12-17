@@ -1,6 +1,6 @@
 ---
 title: '2020 돌아보기'
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 comments: true
 date: '2021-01-07'
 ---

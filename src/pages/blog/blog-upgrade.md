@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: '우당탕탕 블로그 업그레이드'
 date: '2026-11-09'
 ---
@@ -48,11 +48,12 @@ date: '2026-11-09'
 추가 할 것
 
 - 다크 / 라이트 모드
-- 글에 날짜 작성 날짜 추가
+- 글에 작성 날짜 추가
 - 글 숨기기 기능
 - OpenGraph 이미지
 
 기회가 되면 추가 할 것
-
 - 프로젝트
 - 경력
+
+# 제목

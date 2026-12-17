@@ -1,5 +1,5 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
+layout: ../../layouts/post-layout.astro
 title: '문제해결 : 나쁜 컴포넌트'
 date: '2025-10-31'
 description:
@@ -117,3 +117,5 @@ React Router v7 문서에는 없으나, [v6 문서](https://reactrouter.com/6.30
 
 읽어주셔서 감사하고, 잘못된 내용이나 질문있으시면 언제든지 말씀해주시면 됩니다!
 그럼 다음에 뵙겠습니다!
+
+

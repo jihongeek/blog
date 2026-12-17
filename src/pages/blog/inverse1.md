@@ -1,6 +1,6 @@
 ---
 title: '[선형대수] 역행렬 계산은 저에게 너무 복잡합니다만?'
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 comments: true
 use_math: true
 date: '2021-08-09'

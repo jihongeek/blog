@@ -1,6 +1,6 @@
 ---
 title: '학생부 종합전형 1단계 불합격 후기'
-layout: '../../layouts/BlogPostLayout.astro'
+layout: '../../layouts/post-layout.astro'
 comments: true
 description: '강하고 담대하라.'
 keyword: 'life'
