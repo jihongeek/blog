@@ -37,7 +37,7 @@ layout: ../../layouts/post-layout.astro
 정보처리기사 유용성에 대해 의견이 분분하지만, 가끔 공고 우대사항에 있어서 취득했다.
 오랜만에 C, Java, Python 코드와 DFS 알고리즘, DB등 전공 내용을 공부하니 대학 시절이 생각나서 즐거웠다.
 
-## DND
+### DND
 
 사이드 프로젝트 동아리 DND 15기로 참여해서 모임 설계 서비스 momo에서 프론트엔드 개발을 맡았다.
 자세한 내용은 역시 [DND 후기](https://jihongeek.com/blog/after-dnd/) 글에서 확인할 수 있다.
