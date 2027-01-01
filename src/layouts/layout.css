@@ -6,7 +6,7 @@ body {
   display: flex;
   justify-content: center;
   font-family:
-    'Pretendard JP',
+    'Pretendard Variable',
     Pretendard,
     -apple-system,
     BlinkMacSystemFont,
@@ -14,13 +14,9 @@ body {
     Roboto,
     'Helvetica Neue',
     'Segoe UI',
-    'Hiragino Sans',
     'Apple SD Gothic Neo',
-    Meiryo,
-    'Noto Sans JP',
     'Noto Sans KR',
     'Malgun Gothic',
-    Osaka,
     'Apple Color Emoji',
     'Segoe UI Emoji',
     'Segoe UI Symbol',
