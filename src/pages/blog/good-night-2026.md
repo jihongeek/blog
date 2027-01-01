@@ -117,4 +117,4 @@ RSI(Recursive Self Improvement)라고 들어봤는가? 재귀적 자기 개선 �
 
 그럼 Good Night 2026.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_J-OaFVdTKE?si=SNW_8RGV2e4my9z0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="315" height="315" src="https://www.youtube.com/embed/_J-OaFVdTKE?si=SNW_8RGV2e4my9z0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
